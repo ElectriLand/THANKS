@@ -5,31 +5,35 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#102b50">
-<title>سپاس از خرید شما | ELECTRI LAND</title>
+<title>ELECTRI LAND | Thank You</title>
 
 <style>
 *{box-sizing:border-box}
 
 body{
  margin:0;
- padding:24px 14px;
+ min-height:100vh;
+ padding:12px;
+ display:flex;
+ align-items:center;
+ justify-content:center;
  background:#f2f5fa;
- color:#26364b;
  font-family:Tahoma,Arial,sans-serif;
+ color:#26364b;
 }
 
 .container{
- max-width:440px;
- margin:auto;
- padding:28px 22px;
+ width:100%;
+ max-width:420px;
+ padding:22px 20px 16px;
  background:#fff;
  border-radius:20px;
- box-shadow:0 8px 35px #172e5015;
+ box-shadow:0 7px 30px #172e5015;
  text-align:center;
 }
 
 .logo{
- font-size:29px;
+ font-size:27px;
  font-weight:bold;
  letter-spacing:1px;
  color:#173b68;
@@ -37,83 +41,79 @@ body{
 .logo span{color:#f2a900}
 
 .line{
- width:55px;height:4px;
+ width:45px;
+ height:3px;
  background:#f2a900;
- margin:15px auto 24px;
+ margin:11px auto 16px;
  border-radius:5px;
 }
 
-h1{font-size:22px;margin:12px 0}
-h2{font-size:18px}
-p{
+h1{
+ font-size:20px;
+ margin:0 0 7px;
+}
+
+.thanks{
+ font-size:13px;
  color:#64748b;
- font-size:14px;
- line-height:2;
+ margin:0;
 }
 
 .gift{
  background:#fff8e8;
  border:1px solid #f4dfae;
- border-radius:15px;
- padding:19px 13px;
- margin:23px 0;
+ border-radius:14px;
+ padding:13px 12px;
+ margin:17px 0;
+}
+
+.gift-title{
+ font-size:16px;
+ font-weight:bold;
+ margin:0;
 }
 
 .discount{
  color:#d58b00;
- font-size:29px;
+ font-size:27px;
  font-weight:bold;
- margin:12px 0;
+ margin:7px 0;
 }
 
 .code{
  direction:ltr;
- background:white;
+ background:#fff;
  border:1px dashed #d5a33e;
- border-radius:9px;
- padding:13px 5px;
- font-size:19px;
+ border-radius:8px;
+ padding:10px 5px;
+ font-size:17px;
  font-weight:bold;
  letter-spacing:1px;
- color:#263b57;
 }
 
 button{
  width:100%;
  border:0;
- border-radius:10px;
- padding:13px;
- margin-top:12px;
- font-size:15px;
+ border-radius:9px;
+ padding:10px;
+ margin-top:9px;
+ font-size:14px;
  font-weight:bold;
- cursor:pointer;
  background:#173b68;
  color:white;
+ cursor:pointer;
 }
 
-button:active{opacity:.8}
-
-.support,.social{
- border-top:1px solid #edf0f5;
- margin-top:23px;
- padding-top:20px;
-}
-
-.phone{
- display:block;
- direction:ltr;
- font-size:23px;
+.social-title{
+ font-size:16px;
  font-weight:bold;
- color:#173b68;
- margin:13px 0;
- text-decoration:none;
+ margin:16px 0 11px;
 }
 
 .social-grid{
  display:grid;
  grid-template-columns:1fr 1fr;
- gap:11px;
- margin-top:18px;
+ gap:9px;
 }
 
 .social-link{
@@ -121,17 +121,17 @@ button:active{opacity:.8}
  align-items:center;
  justify-content:center;
  gap:8px;
- padding:13px 5px;
- border-radius:11px;
+ padding:11px 5px;
+ border-radius:10px;
  color:white;
- font-size:14px;
+ font-size:13px;
  font-weight:bold;
  text-decoration:none;
 }
 
 .social-link svg{
- width:25px;
- height:25px;
+ width:23px;
+ height:23px;
  fill:currentColor;
  flex-shrink:0;
 }
@@ -143,40 +143,46 @@ button:active{opacity:.8}
 
 .channel{
  display:flex;
- justify-content:center;
  align-items:center;
+ justify-content:center;
  gap:8px;
- margin-top:13px;
- padding:13px;
+ margin-top:9px;
+ padding:10px;
  border:1px solid #2589d8;
- border-radius:11px;
+ border-radius:9px;
  color:#2589d8;
- font-size:14px;
+ font-size:13px;
  font-weight:bold;
  text-decoration:none;
 }
 
 .channel svg{
- width:23px;
- height:23px;
+ width:21px;
+ height:21px;
  fill:currentColor;
 }
 
 .rating{
- margin-top:24px;
+ margin-top:15px;
+ padding-top:11px;
  border-top:1px solid #edf0f5;
- padding-top:17px;
 }
 
 .stars{
  color:#e9a51c;
- font-size:23px;
+ font-size:21px;
  letter-spacing:4px;
 }
 
-.footer{
- margin-top:24px;
+.rating p{
  font-size:12px;
+ color:#64748b;
+ margin:5px 0 0;
+}
+
+.footer{
+ margin-top:12px;
+ font-size:11px;
  color:#8793a3;
 }
 </style>
@@ -185,138 +191,105 @@ button:active{opacity:.8}
 <body>
 <main class="container">
 
-  <div class="logo">ELECTRI <span>LAND</span></div>
-  <div class="line"></div>
+<div class="logo">ELECTRI <span>LAND</span></div>
+<div class="line"></div>
 
-  <h1>💙 از خرید شما سپاسگزاریم</h1>
+<h1>💙 از خرید شما سپاسگزاریم</h1>
+<p class="thanks">خوشحالیم که الکتری‌لند را انتخاب کردید.</p>
 
-  <p>
-    از اینکه الکتری‌لند را برای خرید قطعات
-    الکترونیکی انتخاب کردید، خوشحالیم.
-  </p>
+<section class="gift">
+<p class="gift-title">🎁 هدیه خرید بعدی شما</p>
+<div class="discount">۱۰٪ تخفیف</div>
+<div class="code" id="coupon">JGM9V_0510_4596</div>
+<button onclick="copyCoupon()" id="copyBtn">کپی کد تخفیف</button>
+</section>
 
-  <section class="gift">
-    <h2>🎁 هدیه خرید بعدی شما</h2>
-    <div class="discount">۱۰٪ تخفیف</div>
-    <p>کد تخفیف خرید بعدی شما:</p>
+<section>
+<div class="social-title">ارتباط با ما | ElecteriLand</div>
 
-    <div class="code" id="coupon">
-      JGM9V_0510_4596
-    </div>
+<div class="social-grid">
 
-    <button onclick="copyCoupon()" id="copyBtn">
-      کپی کد تخفیف
-    </button>
-  </section>
+<a class="social-link whatsapp"
+href="https://wa.me/ElecteriLand"
+target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24">
+<path d="M12 2a9.8 9.8 0 0 0-8.4 14.8L2 22l5.4-1.5A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3.2.9.9-3.1-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.3.2-.3.6-1 .1-.2 0-.4 0-.5l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.2-.3-.2-.5-.3z"/>
+</svg>
+WhatsApp
+</a>
 
-  <section class="support">
-    <h2>🔧 پشتیبانی و مشاوره فنی</h2>
-    <p>برای پرسش‌های فنی و پیگیری سفارش با ما در ارتباط باشید.</p>
+<a class="social-link telegram"
+href="https://t.me/ElecteriLand"
+target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24">
+<path d="M21.9 4.2 18.7 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.7l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.7 3c.9-.3 1.6.2 1.2 1.2z"/>
+</svg>
+Telegram
+</a>
 
-    <a class="phone" href="tel:09961002486">
-      ۰۹۹۶۱۰۰۲۴۸۶
-    </a>
-  </section>
+<a class="social-link rubika"
+href="https://rubika.ir/ElecteriLand"
+target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24">
+<path d="M12 1.5 21 6v12l-9 4.5L3 18V6zm0 3.1L6 7.5v9l6 3 6-3v-9z"/>
+<path d="M9 9h6v6H9z"/>
+</svg>
+Rubika
+</a>
 
-  <section class="social">
-    <h2>ارتباط با الکتری‌لند</h2>
-    <p>به آیدی <b dir="ltr">ElecteriLand</b> در پیام‌رسان‌های زیر پیام دهید.</p>
+<a class="social-link bale"
+href="https://ble.ir/ElecteriLand"
+target="_blank" rel="noopener">
+<svg viewBox="0 0 24 24">
+<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.7 6.2-1.4 7.1c-.1.5-.4.7-.8.4l-2.4-1.8-1.2 1.2c-.2.2-.3.3-.5.3l.2-2.5 4.5-4.1c.2-.2-.1-.3-.3-.1l-5.6 3.5-2.4-.8c-.5-.2-.5-.5.1-.8l9.2-3.5c.5-.2.8.1.6.7z"/>
+</svg>
+Bale
+</a>
 
-    <div class="social-grid">
+</div>
 
-      <!-- WhatsApp -->
-      <a class="social-link whatsapp"
-         href="https://wa.me/ElecteriLand"
-         target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 2a9.8 9.8 0 0 0-8.4 14.8L2 22l5.4-1.5A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3.2.9.9-3.1-.2-.3A8 8 0 1 1 12 20zm4.4-6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.8c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.3.2-.3.6-1 .1-.2 0-.4 0-.5l-.7-1.6c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.2.7 3 .6.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.1-1.2-.1-.2-.3-.2-.5-.3z"/>
-        </svg>
-        WhatsApp
-      </a>
+<a class="channel"
+href="https://ble.ir/electriland"
+target="_blank" rel="noopener">
+عضویت در کانال بله
+</a>
+</section>
 
-      <!-- Telegram -->
-      <a class="social-link telegram"
-         href="https://t.me/ElecteriLand"
-         target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24">
-          <path d="M21.9 4.2 18.7 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L6.1 13.7l-5-1.6c-1.1-.3-1.1-1.1.2-1.6L20.7 3c.9-.3 1.6.2 1.2 1.2z"/>
-        </svg>
-        Telegram
-      </a>
+<section class="rating">
+<div class="stars">★★★★★</div>
+<p>ثبت امتیاز و نظر شما باعث خوشحالی ماست.</p>
+</section>
 
-      <!-- Rubika -->
-      <a class="social-link rubika"
-         href="https://rubika.ir/ElecteriLand"
-         target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 1.5 21 6v12l-9 4.5L3 18V6zm0 3.1L6 7.5v9l6 3 6-3v-9z"/>
-          <path d="M9 9h6v6H9z"/>
-        </svg>
-        Rubika
-      </a>
-
-      <!-- Bale -->
-      <a class="social-link bale"
-         href="https://ble.ir/ElecteriLand"
-         target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24">
-          <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.7 6.2-1.4 7.1c-.1.5-.4.7-.8.4l-2.4-1.8-1.2 1.2c-.2.2-.3.3-.5.3l.2-2.5 4.5-4.1c.2-.2-.1-.3-.3-.1l-5.6 3.5-2.4-.8c-.5-.2-.5-.5.1-.8l9.2-3.5c.5-.2.8.1.6.7z"/>
-        </svg>
-        Bale
-      </a>
-
-    </div>
-
-    <a class="channel"
-       href="https://ble.ir/electriland"
-       target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24">
-        <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.7 6.2-1.4 7.1c-.1.5-.4.7-.8.4l-2.4-1.8-1.2 1.2c-.2.2-.3.3-.5.3l.2-2.5 4.5-4.1c.2-.2-.1-.3-.3-.1l-5.6 3.5-2.4-.8c-.5-.2-.5-.5.1-.8l9.2-3.5c.5-.2.8.1.6.7z"/>
-      </svg>
-      عضویت در کانال بله
-    </a>
-  </section>
-
-  <section class="rating">
-    <div class="stars">★★★★★</div>
-    <p>
-      خوشحال می‌شویم با ثبت امتیاز و نظرتان،
-      به ما در بهتر شدن کمک کنید.
-    </p>
-  </section>
-
-  <div class="footer">
-    ELECTRI LAND
-  </div>
+<div class="footer">ELECTRI LAND</div>
 
 </main>
 
 <script>
 function copyCoupon(){
-  const code = "JGM9V_0510_4596";
-  const btn = document.getElementById("copyBtn");
+ const code="JGM9V_0510_4596";
+ const btn=document.getElementById("copyBtn");
 
-  if(navigator.clipboard && window.isSecureContext){
-    navigator.clipboard.writeText(code).then(()=>{
-      btn.innerText = "✓ کد تخفیف کپی شد";
-    }).catch(()=>fallbackCopy(code,btn));
-  }else{
-    fallbackCopy(code,btn);
-  }
+ if(navigator.clipboard && window.isSecureContext){
+  navigator.clipboard.writeText(code).then(()=>{
+   btn.innerText="✓ کد تخفیف کپی شد";
+  }).catch(()=>fallbackCopy(code,btn));
+ }else{
+  fallbackCopy(code,btn);
+ }
 }
 
 function fallbackCopy(code,btn){
-  const input=document.createElement("textarea");
-  input.value=code;
-  document.body.appendChild(input);
-  input.select();
-  try{
-    document.execCommand("copy");
-    btn.innerText="✓ کد تخفیف کپی شد";
-  }catch(e){
-    btn.innerText="کد را دستی کپی کنید";
-  }
-  input.remove();
+ const input=document.createElement("textarea");
+ input.value=code;
+ document.body.appendChild(input);
+ input.select();
+ try{
+  document.execCommand("copy");
+  btn.innerText="✓ کد تخفیف کپی شد";
+ }catch(e){
+  btn.innerText="کد را دستی کپی کنید";
+ }
+ input.remove();
 }
 </script>
 
